@@ -309,6 +309,7 @@ local SecretFishList = {
     "Velobyte", "ShellShock X", "Cenobyte.EXE", "Jellybeam", "GigaByte", "Spiritborn Axolotl", "SweetTooth Gourdling", 
     "Mawsoleum", "Vineyard Kraken", "Soulveil Koi", "Sky Blue Talon Shark", "Midnight Blue Wildes Shark",
     "Soulwake Express", "Dawnbringer Betta", "Steamforged Whale", "Seraphyrion", "Pressurized King Crab",
+    "Elparty Gran Maja",
 }
 
 local ForgottenList = {
@@ -465,6 +466,7 @@ local FishChanceData = {
     ["Steamforged Whale"]         = "1 in 5.5M",
     ["Seraphyrion"]               = "1 in 35M",
     ["Pressurized King Crab"]     = "1 in 1.5M",
+    ["Elparty Gran Maja"]         = "1 in 4M",
 }
 
 -- local NP = "https://raw.githubusercontent.com/revkatomy-max/new-pisit-image/main/"
@@ -582,6 +584,7 @@ local FishImageURL = {
     ["Steamforged Whale"]         = NP .. "steamforged.png",
     ["Seraphyrion"]               = NP .. "seraphyrion.png",
     ["Pressurized King Crab"]     = NP .. "pressurized.png",
+    ["Elparty Gran Maja"]         = NP .. "elparty.png",
 }
 
 local FishImageURLLower = {}
