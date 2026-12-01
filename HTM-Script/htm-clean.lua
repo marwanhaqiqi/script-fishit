@@ -584,10 +584,24 @@ end
 --  FISH DETECTION
 -- ============================================================
 
+-- Mutasi yang namanya mengandung nama ikan secret (huruf kecil semua)
+local MutasiContainsSecret = { "leviathan rage" }
+
 local function FindSecretFish(fishName)
-    local lower = string.lower(fishName)
+    -- buang dulu mutasi yang namanya mengandung nama secret fish
+    local work, extraMutasi = fishName, nil
+    for _, mut in ipairs(MutasiContainsSecret) do
+        local s, e = string.find(string.lower(work), mut, 1, true)
+        if s then
+            extraMutasi = work:sub(s, e)
+            work = Trim(work:sub(1, s - 1) .. " " .. work:sub(e + 1))
+            break
+        end
+    end
+
+    local lower = string.lower(work)
     for _, baseName in ipairs(SecretFishList) do
-        if lower == string.lower(baseName) then return baseName, nil end
+        if lower == string.lower(baseName) then return baseName, extraMutasi end
     end
     local bestBase, bestLen, bestMutasi = nil, 0, nil
     for _, baseName in ipairs(SecretFishList) do
@@ -595,7 +609,7 @@ local function FindSecretFish(fishName)
         if s then
             local mutasi = nil
             if s > 1 then
-                mutasi = fishName:sub(1, s - 1):match("^%s*(.-)%s*$")
+                mutasi = work:sub(1, s - 1):match("^%s*(.-)%s*$")
                 if mutasi == "" then mutasi = nil end
             end
             if #baseName > bestLen then
@@ -604,6 +618,9 @@ local function FindSecretFish(fishName)
                 bestMutasi = mutasi
             end
         end
+    end
+    if bestBase and extraMutasi then
+        bestMutasi = bestMutasi and (extraMutasi .. " " .. bestMutasi) or extraMutasi
     end
     return bestBase, bestMutasi
 end
