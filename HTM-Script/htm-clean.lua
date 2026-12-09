@@ -105,7 +105,7 @@ local SecretFishList = {
     "Velobyte", "ShellShock X", "Cenobyte.EXE", "Jellybeam", "GigaByte", "Spiritborn Axolotl", 
     "SweetTooth Gourdling", "Mawsoleum", "Vineyard Kraken", "Soulveil Koi", "Sky Blue Talon Shark", "Midnight Blue Wildes Shark",
     "Soulwake Express", "Dawnbringer Betta", "Steamforged Whale", "Seraphyrion", "Pressurized King Crab",
-    "Elparty Gran Maja", "Reefborn Monarch",
+    "Elparty Gran Maja", "Reefborn Monarch", "Voidspire Core", 
 }
 
 local ForgottenList = {
@@ -238,6 +238,7 @@ local FishChanceData = {
     ["Pressurized King Crab"]     = "1 in 1.5M",
     ["Elparty Gran Maja"]         = "1 in 4M",
     ["Reefborn Monarch"]          = "1 in 1.2M",
+    ["Voidspire Core"]            = "1 in 6.50M",
 }
 
 -- local NP = "https://raw.githubusercontent.com/revkatomy-max/new-pisit-image/main/"
@@ -353,6 +354,7 @@ local FishImageURL = {
     ["Pressurized King Crab"]     = NP .. "pressurized.png",
     ["Elparty Gran Maja"]         = NP .. "elparty.png",
     ["Reefborn Monarch"]          = NP .. "reefborn.png",
+    ["Voidspire Core"]            = NP .. "reefborn.png",
 }
 
 local FishImageURLLower = {}
