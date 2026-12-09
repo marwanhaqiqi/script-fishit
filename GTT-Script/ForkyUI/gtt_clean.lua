@@ -587,7 +587,7 @@ local FishImageURL = {
     ["Pressurized King Crab"]     = NP .. "pressurized.png",
     ["Elparty Gran Maja"]         = NP .. "elparty.png",
     ["Reefborn Monarch"]          = NP .. "reefborn.png",
-    ["Voidspire Core"]            = NP .. "reefborn.png",
+    ["Voidspire Core"]            = NP .. "voidspire.png",
 }
 
 local FishImageURLLower = {}
