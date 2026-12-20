@@ -106,7 +106,7 @@ local SecretFishList = {
     "SweetTooth Gourdling", "Mawsoleum", "Vineyard Kraken", "Soulveil Koi", "Sky Blue Talon Shark", "Midnight Blue Wildes Shark",
     "Soulwake Express", "Dawnbringer Betta", "Steamforged Whale", "Seraphyrion", "Pressurized King Crab",
     "Elparty Gran Maja", "Reefborn Monarch", "Voidspire Core", "Gingerbread Whaleshark", "Snowdrift Whale",
-    "Snowglobe Sea Turtle", "Yule Greench",
+    "Snowglobe Sea Turtle", "Yule Greench", "Gingersnapper",
 }
 
 local ForgottenList = {
