@@ -310,14 +310,14 @@ local SecretFishList = {
     "Mawsoleum", "Vineyard Kraken", "Soulveil Koi", "Sky Blue Talon Shark", "Midnight Blue Wildes Shark",
     "Soulwake Express", "Dawnbringer Betta", "Steamforged Whale", "Seraphyrion", "Pressurized King Crab",
     "Elparty Gran Maja", "Reefborn Monarch", "Voidspire Core", "Gingerbread Whaleshark", "Snowdrift Whale",
-    "Snowglobe Sea Turtle", 
+    "Snowglobe Sea Turtle", "Yule Greench",
 }
 
 local ForgottenList = {
     "Sea Eater", "Thunderzilla", "Iridesca", "Frostbite Leviathan", "Fluorivane", "Cerulean Dragon","Crystalline Behemoth",
     "Trench Warden", "Ragnarex", "Astralune", "Crimson Dreadtusk",
     "Overlord Hydra", "Elemental Hydra", "Everbloom", "Cenobyte.EXE", "Mawsoleum", "Soulwake Express",
-    "Seraphyrion",
+    "Seraphyrion", "Gingersnapper",
 }
 
 local MutasiList = {
@@ -338,6 +338,7 @@ local MutasiFalsePositiveSpecies = {
     "midnight stars squid",
     "cosmic blobfish",
     "cosmic hammerhead shark",
+    "cosmic seahorse",
 
 }
 
@@ -472,6 +473,8 @@ local FishChanceData = {
     ["Gingerbread Whaleshark"]    = "1 in 750K",
     ["Snowdrift Whale"]           = "1 in 750K",
     ["Snowglobe Sea Turtle"]      = "1 in 1.75M",
+    ["Yule Greench"]              = "1 in 1M",
+    ["Gingersnapper"]             = "1 in 20M",
 }
 
 -- local NP = "https://raw.githubusercontent.com/revkatomy-max/new-pisit-image/main/"
@@ -595,6 +598,8 @@ local FishImageURL = {
     ["Gingerbread Whaleshark"]    = NP .. "gingerbread.png",
     ["Snowdrift Whale"]           = NP .. "snowdrift.png",
     ["Snowglobe Sea Turtle"]      = NP .. "snowglobe.png",
+    ["Yule Greench"]              = NP .. "yule.png",
+    ["Gingersnapper"]             = NP .. "gingersnapper.png",
 }
 
 local FishImageURLLower = {}
