@@ -106,7 +106,7 @@ local SecretFishList = {
     "SweetTooth Gourdling", "Mawsoleum", "Vineyard Kraken", "Soulveil Koi", "Sky Blue Talon Shark", "Midnight Blue Wildes Shark",
     "Soulwake Express", "Dawnbringer Betta", "Steamforged Whale", "Seraphyrion", "Pressurized King Crab",
     "Elparty Gran Maja", "Reefborn Monarch", "Voidspire Core", "Gingerbread Whaleshark", "Snowdrift Whale",
-    "Snowglobe Sea Turtle", "Yule Greench", "Gingersnapper",
+    "Snowglobe Sea Turtle", "Yule Greench", "Gingersnapper", "Icebreaker Nessie",
 }
 
 local ForgottenList = {
@@ -245,6 +245,7 @@ local FishChanceData = {
     ["Snowglobe Sea Turtle"]      = "1 in 1.75M",
     ["Yule Greench"]              = "1 in 1M",
     ["Gingersnapper"]             = "1 in 20M",
+    ["Icebreaker Nessie"]         = "1 in 5M",
 }
 
 -- local NP = "https://raw.githubusercontent.com/revkatomy-max/new-pisit-image/main/"
@@ -366,6 +367,7 @@ local FishImageURL = {
     ["Snowglobe Sea Turtle"]      = NP .. "snowglobe.png",
     ["Yule Greench"]              = NP .. "yule.png",
     ["Gingersnapper"]             = NP .. "gingersnapper.png",
+    ["Icebreaker Nessie"]         = NP .. "icebreaker.png",
 }
 
 local FishImageURLLower = {}

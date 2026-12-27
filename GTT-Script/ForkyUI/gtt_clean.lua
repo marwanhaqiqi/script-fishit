@@ -317,7 +317,7 @@ local ForgottenList = {
     "Sea Eater", "Thunderzilla", "Iridesca", "Frostbite Leviathan", "Fluorivane", "Cerulean Dragon","Crystalline Behemoth",
     "Trench Warden", "Ragnarex", "Astralune", "Crimson Dreadtusk",
     "Overlord Hydra", "Elemental Hydra", "Everbloom", "Cenobyte.EXE", "Mawsoleum", "Soulwake Express",
-    "Seraphyrion", "Gingersnapper", 
+    "Seraphyrion", "Gingersnapper", "Icebreaker Nessie",
 }
 
 local MutasiList = {
@@ -475,6 +475,7 @@ local FishChanceData = {
     ["Snowglobe Sea Turtle"]      = "1 in 1.75M",
     ["Yule Greench"]              = "1 in 1M",
     ["Gingersnapper"]             = "1 in 20M",
+    ["Icebreaker Nessie"]         = "1 in 5M",
 }
 
 -- local NP = "https://raw.githubusercontent.com/revkatomy-max/new-pisit-image/main/"
@@ -600,6 +601,7 @@ local FishImageURL = {
     ["Snowglobe Sea Turtle"]      = NP .. "snowglobe.png",
     ["Yule Greench"]              = NP .. "yule.png",
     ["Gingersnapper"]             = NP .. "gingersnapper.png",
+    ["Icebreaker Nessie"]         = NP .. "icebreaker.png",
 }
 
 local FishImageURLLower = {}
